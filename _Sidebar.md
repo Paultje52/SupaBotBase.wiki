@@ -1,0 +1,6 @@
+* [Home](./Home)
+* [Main Class](./Main-Class)
+  * [Commands](./Commands)
+  * [Events](./Events)
+  * [Functions](./Functions)
+* [Slash Commands](./Slash-Commands)
