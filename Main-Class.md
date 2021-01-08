@@ -151,7 +151,7 @@ bot.start().then(() => {
 ```
 
 ## registerSlashCommands
-This function uses all the loaded commands to register slash commands at discord. During development, paste your bot token as a string as the only parameter to only enable the commands in one guild. This is usefull for development. Look at [SlashCommands](./slashcommands) for more information about slash commands in discord and SupaBotBase.
+This function uses all the loaded commands to register slash commands at discord. During development, paste your bot token as a string as the only parameter to only enable the commands in one guild. This is usefull for development. Look at [Slash Commands](./Slash-Commands) for more information about slash commands in discord and SupaBotBase.
 
 > It's recommended to register the slash commands after you logged in your bot for stability reasons.
 
