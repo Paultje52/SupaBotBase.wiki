@@ -1,1 +1,105 @@
-Soon!
+Commands are triggered when there is a valid chat message or when a slash command is triggered. You can disable one of these triggers in the [Config](./Config).
+
+# Constructor
+To make things easy, it's recommended to extend your class with the `CommandConstructor` of SupaBotBase: `require("SupaBotBase").CommandConstructor`.
+```js
+const CommandConstructor = require(`SupaBotBase`).CommandConstructor;
+module.exports = class Ping extends CommandConstructor {
+  constructor() {
+    super();
+    // Configure your command
+  }
+}
+```
+
+In your constructor, you can use the following functions to configure your command.
+
+## this.setHelp()
+First, the sethelp. This is used to set your command name, description, usage and category. The name is required. If you're registering slash commands, the description is also required.<br>
+The parameter is an object with these keys. For `usage`, you can use `%PREFIX%` for the prefix and `%CMD%` for the command name (or alias).
+
+**Example**
+```js
+this.setHelp({
+  name: "command_name",
+  description: "Does something!"",
+  usage: "%PREFIX%%CMD%",
+  category: "SomeCategory"
+});
+```
+
+## this.setExamples()
+With this method, you can set your command examples. Each new example, is a new parameter in this method. You can use `%PREFIX%` for the prefix and `%CMD%` for the command name (or alias).
+
+**Example**
+```js
+this.setExamples(
+  "%PREFIX%%CMD% something",
+  "%PREFIX%%CMD% lol"
+)
+```
+
+## this.setAliases()
+This method allowes you to set aliases for normal text command calls. Each new example, is a new parameter in this method.
+
+**Example**
+```js
+this.setAliases("alias1", "alias2", "alias3");
+```
+
+## this.setSlashCommandsEnabled()
+If the parameter in this method is `false`, slash commands are disabled for this command. The default value is `true`.
+
+**Example**
+```js
+this.setSlashCommandsEnabled(false);
+```
+
+## this.setSlashCommandType()
+You can set the type of message response to a slash command. To use this, you need to use `message.answerCommand("ANSWER")`.<br>
+There are two options.
+- Shown (default)
+- Hidden
+
+There are many limitations to the hidden command response.
+- You can't send embeds or files, just normal text
+- You can't edit the message and when the user reloads their discord client, the message is deleted.
+- You have to respond within 3 seconds of reciving the message. With discord API latency and command handler latency, you sould respond within 1 - 2 seconds. First sending a normal message and waiting is 9/10 times too long.
+
+**Example**
+```js
+this.setSlashCommandType("hidden");
+```
+
+## this.setRequiredPermissions()
+This method has one parameters: An object with two optional keys: `bot` and `user`. The value needs to be an array with strings, the strings are the permission names from discord.
+
+**Example**
+```js
+this.setRequiredPermissions({
+  bot: ["MANAGE_MESSAGES"],
+  user: ["MANAGE_MESSAGES"]
+});
+```
+
+## this.setRestriction()
+This method allowes you to set a channel, user or guild restriction. This restriction can be specific in the command or can be a key from the database, so you can update your restriction in your code.
+
+**Examples**
+```js
+this.setRestriction("user", "specific", ["ID1", "ID2"]);
+this.setRestriction("channel", "specific", "ID3");
+this.setRestriction("guild", "database", "db-key");
+// db-key (key in database) = ["ID4", "ID5"]
+```
+
+## this.setPermissionChecks()
+You can add permission checks in the main bot file, click [here](./Main-Class#setpermissioncheck) to see how.
+
+**Example**
+```js
+this.setPermissionChecks("test1", "test2");
+```
+
+## setArgs()
+> _Soon!_
