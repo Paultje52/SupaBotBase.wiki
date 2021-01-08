@@ -47,6 +47,7 @@ Asynchronous function to load the functions, events and commands, with the defau
 bot.loadAll().then(() => {
   // Everything loaded!
 });
+```
 
 ## loadFunctions
 Asynchronous function to load all the functions and bound then to `bot.<functionName>`.<br>
