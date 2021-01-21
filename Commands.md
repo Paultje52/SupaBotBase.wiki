@@ -104,7 +104,10 @@ this.setPermissionChecks("test1", "test2");
 ## setArgs()
 With this function, you can set your command arguments. For a message, the arguments get automaticly checked and parsed! This is the same as Discord's slash command arguments, you can read it [here](https://discord.com/developers/docs/interactions/slash-commands#example-walkthrough).
 
-Each parameter in this function is another possible argument. Look at discord's explanation for more information about how to configure it.
+Each parameter in this function is another possible argument. Look at discord's explanation for more information about how to configure it.<br>
+Look at [Slash Commands](./Slash-Commands#Args) for more information.
+
+> **Warning:** When setting the arguments, SupaBaseBot will try to parse the arguments, even for normal messages. When arguments aren't correct the bot won't run the command. When they are correct, the correct type is assigned. When you, for example, set the type as a member, this is automatically parsed, so the argument is a member object.
 
 ## Whole command
 ```js
