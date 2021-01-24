@@ -4,3 +4,5 @@
   * [Events](./Events)
   * [Functions](./Functions)
 * [Slash Commands](./Slash-Commands)
+* [Config](./Config)
+* [Utilities](./Utilities)
