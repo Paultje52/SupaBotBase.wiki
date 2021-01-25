@@ -3,6 +3,7 @@
   * [Commands](./Commands)
   * [Events](./Events)
   * [Functions](./Functions)
+  * [ErrorHandler](./ErrorHandler)
 * [Slash Commands](./Slash-Commands)
 * [Config](./Config)
 * [Utilities](./Utilities)
