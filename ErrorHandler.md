@@ -15,6 +15,9 @@ _The error is sent in the log channel (if active) and stored in the database (if
 bot.activateErrorHandler();
 ```
 
+> **Message when an error occurred when running a command**<br>
+![](https://i.postimg.cc/vBMbKrv6/tmp.png)
+
 ## Log channel
 After activating the ErorHandler, you can set a log channel using `bot.errorHandler.setLogChannel("CHANNEL_ID")`. All the errors will be sent with all the information available in this channel. There is even a system to get a invite to the server where the error took place!
 
@@ -24,10 +27,18 @@ When using a database, the error log messages get automatically deleted when you
 bot.errorHandler.setLogChannel("CHANNEL_ID");
 ```
 
+> **Error caused by a command**<br>
+![](https://i.postimg.cc/sx6nrmPH/tmp.png)
+
+> **Error caused by something else**<br>
+![](https://i.postimg.cc/T3w6gNH1/tmp.png)
+
 ## Database
 When you have a database active, you can get your errors (a list and each error) with the command/message data. The functions here are all only available when you have a database active!
 
 The keys in the database are as follows: `error-<ID>`. An error ID is always 8 characters long.
+
+> _Note: You can only fetch the invite in the log channel when you have a database enabled!_
 
 ## getErrorList
 This function returns an array with all the error id's.
