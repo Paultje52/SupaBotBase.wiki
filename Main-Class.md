@@ -163,6 +163,20 @@ bot.registerSlashCommands();
 bot.registerSlashCommands("GUILD_ID");
 ```
 
+## activateErrorHandler
+> _Note: This feature isn't available in the latest NPM release._
+This activates the ErrorHandler. Click [here](./ErrorHandler) for more information.
+```js
+bot.activateErrorHandler();
+```
+
+## translateRawMessageEvents
+> _Note: This feature isn't available in the latest NPM release._
+This method makes sure that when a reaction is added to a message or removed from a message, but that message isn't cached, the `messageReactionAdd` or `messageReactionRemove` event is still called with the normal parameters.
+```js
+bot.translateRawMessageEvents();
+```
+
 ## Whole main bot file
 This is an example of the whole bot file
 ```js
