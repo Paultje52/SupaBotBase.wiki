@@ -1,6 +1,3 @@
-> _Note: The error handler isn't available in the main release yet! Download the prerelease [here](https://github.com/Paultje52/SupaBotBase/releases/tag/pre-v1.1)_
-
-## Activating the ErrorHandler
 You need to activate the ErrorHandler before you can use it. Activating is really simple: Just add `bot.activateErrorHandler()` before you start your bot.
 > **Note:** If you want to use a database to store your errors, you need to activate the ErrorHandler **after** you activated your database.<br>
 Don't want to use a database for your errors? Activate the error handler **before** you activate your database.
