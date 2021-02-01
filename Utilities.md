@@ -48,7 +48,7 @@ bot.loadFunctions(); // Load all the functions
 If you want to disconnect your bot and then connect your bot again to the api without restarting the whole process, follow these steps.
 1. Disconnect your bot with `bot#client#destroy()`.
 2. Start your bot agian with `bot#start`. The message handler and slash command handler will be reloaded. The commands, events and files don't reload automatically.
-> **Warning:** It's better to restart the node process to prevent memory leaks. The problem with this is that you can cause ebugs in your code.
+> **Warning:** It's better to restart the node process to prevent memory leaks. The problem with this is that you can cause bugs in your code.
 ```js
 /* In a command */
 this.client.destroy();
