@@ -164,14 +164,12 @@ bot.registerSlashCommands("GUILD_ID");
 ```
 
 ## activateErrorHandler
-> _Note: This feature isn't available in the latest NPM release._
 This activates the ErrorHandler. Click [here](./ErrorHandler) for more information.
 ```js
 bot.activateErrorHandler();
 ```
 
 ## translateRawMessageEvents
-> _Note: This feature isn't available in the latest NPM release._
 This method makes sure that when a reaction is added to a message or removed from a message, but that message isn't cached, the `messageReactionAdd` or `messageReactionRemove` event is still called with the normal parameters.
 ```js
 bot.translateRawMessageEvents();
@@ -197,6 +195,12 @@ bot.loadAll().then(async () => {
   bot.setPermissionCheck("test", (_message, _args) => {
     return "Nope!";
   });
+
+  // Activate the error handler
+  bot.activateErrorHandler();
+
+  // Translate raw events (MessageReactionAdd and MessageReactionRemove) that discord.js doesn't do because they aren't cached!
+  bot.translateRawMessageEvents();
 
   // Start the bot
   console.log("Starting bot...");
