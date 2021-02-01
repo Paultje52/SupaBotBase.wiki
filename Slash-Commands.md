@@ -17,3 +17,4 @@ Currently, SupaBaseBot only supports global slash commands and the same commands
 It's recommended to enable slash commands after your bot is logged in. The `bot.start()` method is asynchronous. Await it and then call `bot.registerSlashCommands()` method. When in development, set the argument as your development guild id, so the slash commands are applied immediately. 
 
 ## Removing all the slash commands
+You can remove all the slash commands using `bot.removeSlashCommands()`. Just like registering slash commands, you can set the guildID so it removes the slash commands within that guild.
