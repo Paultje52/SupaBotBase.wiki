@@ -46,7 +46,7 @@ This sets the default guild settings. When you set `prefix`, it's the prefix in 
 > **Example**
 > ```js
 > database: {
->   defaultUserSettings: {
+>   DefaultGuildSettings: {
 >     prefix: "!"
 >   }
 > }
