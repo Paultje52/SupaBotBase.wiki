@@ -18,7 +18,8 @@ database.delete("key");
 ## Key names
 User data: `user-<ID>`, on a message on `message.author.settings`.<br>
 Guild data: `guild-<ID>`, on a message on `message.guild.settings`.<br>
-Errors: `error-<ID>`
+Errors: `error-<ID>`<br>
+The table used is `SupaBotBaseData`. This can't be changed without changing the source code!
 
 ## Sqlite database
 Access the database itself on the property `db`.
