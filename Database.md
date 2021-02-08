@@ -24,3 +24,4 @@ Errors: `error-<ID>`
 Access the database itself on the property `db`.
 ```js
 database.db.prepare("SELECT key FROM `SupaBotBaseData` WHERE `key` LIKE 'error-________'").get();
+```
