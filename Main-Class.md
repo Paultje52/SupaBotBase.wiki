@@ -96,6 +96,8 @@ There are a couple options for default values in the [Config](./config).
 bot.createDatabase("db.sqlite");
 ```
 
+> For more information about the database system, see [Database](./Database).
+
 ## addMessageFunction
 You can add your own functions to the message object with `addMessageFunction`.<br>
 There are two required parameters to add your own message function. The first one is the name and the second one is the function.
