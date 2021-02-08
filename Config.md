@@ -1,4 +1,4 @@
-With the function `bot.setConfig`, you can set your config. You can set a couple keys in this config to configure a couple things.
+With the function `bot.setConfig`, you can set your config. You can set a couple keys in this config to configure a couple things. The config is set on `bot.config`, in commands/events/functions on `this.main.config`.
 
 ## Disable
 There are three options you can disable.
