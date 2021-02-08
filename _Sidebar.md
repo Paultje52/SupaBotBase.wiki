@@ -4,6 +4,7 @@
   * [Events](./Events)
   * [Functions](./Functions)
   * [ErrorHandler](./ErrorHandler)
+  * [Database](./Database)
 * [Slash Commands](./Slash-Commands)
 * [Config](./Config)
 * [Utilities](./Utilities)
