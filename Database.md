@@ -16,9 +16,11 @@ database.delete("key");
 ```
 
 ## Key names
-User data: `user-<ID>`, on a message on `message.author.settings`.
-Guild data: `guild-<ID>`, on a message on `message.guild.settings`.
+User data: `user-<ID>`, on a message on `message.author.settings`.<br>
+Guild data: `guild-<ID>`, on a message on `message.guild.settings`.<br>
 Errors: `error-<ID>`
 
 ## Sqlite database
 Access the database itself on the property `db`.
+```js
+database.db.prepare("SELECT key FROM `SupaBotBaseData` WHERE `key` LIKE 'error-________'").get();
