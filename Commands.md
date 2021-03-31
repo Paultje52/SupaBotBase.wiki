@@ -64,7 +64,6 @@ There are two options.
 There are many limitations to the hidden command response.
 - You can't send embeds or files, just normal text
 - You can't edit the message and when the user reloads their discord client, the message is deleted.
-- You have to respond within 3 seconds of reciving the message. With discord API latency and command handler latency, you sould respond within 1 - 2 seconds. First sending a normal message and waiting is 9/10 times too long.
 
 **Example**
 ```js
