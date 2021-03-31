@@ -18,3 +18,8 @@ It's recommended to enable slash commands after your bot is logged in. The `bot.
 
 ## Removing all the slash commands
 You can remove all the slash commands using `bot.removeSlashCommands()`. Just like registering slash commands, you can set the guildID so it removes the slash commands within that guild.
+
+## Limitations
+There are a couple limitations while using slash commands. When receiving a slash command, you have up to 15 minutes to respond. You can respond with `message.answerCommand()`. After that, you can edit the message with `.edit` and remove it with `.delete`. Setting a timeout works just like discord.js' `message#delete`: `{timeout: 1000}` for a timeout of one second.
+
+When the slash command is hidden, you can't send embeds. When it's show you can.
