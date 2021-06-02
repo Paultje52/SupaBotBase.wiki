@@ -5,6 +5,8 @@
   * [Functions](./Functions)
   * [ErrorHandler](./ErrorHandler)
   * [Database](./Database)
+  * [CommandArgument](./CommandArgument)
+  * [ButtonHandler](./ButtonHandler)
 * [Slash Commands](./Slash-Commands)
 * [Config](./Config)
 * [Utilities](./Utilities)
