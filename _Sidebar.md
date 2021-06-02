@@ -9,4 +9,5 @@
   * [ButtonHandler](./ButtonHandler)
 * [Slash Commands](./Slash-Commands)
 * [Config](./Config)
+* [Message Object](./Message)
 * [Utilities](./Utilities)
