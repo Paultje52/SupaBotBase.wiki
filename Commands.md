@@ -105,6 +105,11 @@ With this function, you can set your command arguments. For a message, the argum
 
 > **Warning:** When setting the arguments, SupaBaseBot will try to parse the arguments, even for normal messages. When arguments aren't correct the bot won't run the command. When they are correct, the correct type is assigned. When you, for example, set the type as a member, this is automatically parsed, so the argument is a member object.
 
+For more information about how to use the `setArgs`, please look at the [discord docs](https://discord.com/developers/docs/interactions/slash-commands#example-walkthrough).
+
+### **V1.2**
+> _This is how it's going to be in the newest release, v1.2. It's currently still in the beta face._
+
 Each new argument is a new parameter in this function. An argument can be constructed with [CommandArgument](./CommandArgument). Here is an example.
 ```js
 this.setArgs(
