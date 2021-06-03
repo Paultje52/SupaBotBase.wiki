@@ -15,7 +15,49 @@ const {
 ```
 
 # CommandArgument
-**Todo!**
+The CommandArgument class is chainable.
+## Constructor
+Constructing this class requires one parameter, the argument type. It needs to be a number, but you can also use [Types](#Types)
+## setName
+Sets the name of the argument. Parameter needs to be a string.
+## setDescription
+Sets the description of the argument. Parameter needs to be a string.
+## setRequired
+Set if the argument is required. Parameter needs to be a boolean.
+## setOptions
+When setting a string this is optional. When setting a subcommand (group) this is required. The parameters can be [CommandArgument](#CommandArgument) or [CommandArgumentChoice](#CommandArgumentChoice). Each new parameter is a new option.
+## Example
+```js
+const { 
+  CommandArgument, 
+  CommandArgument: {CommandArgumentChoice, types: commandArgumentType} 
+} = require("supabotbase");
+
+// ...
+// In a command constructor
+this.setArgs(
+  // First argument
+  new CommandArgument(commandArgumentType.user)
+    .setName("user")
+    .setDescription("The target user")
+    .setRequired(true),
+  // Second argument
+  new CommandArgument(commandArgumentType.string)
+    .setName("action")
+    .setDescription("An action for the user")
+    .setRequired(true)
+    .setOptions(
+      // First choice
+      new CommandArgumentChoice()
+        .setName("Ban the user")
+        .setValue("ban"),
+      // Second choice
+      new CommandArgumentChoice()
+        .setName("Kick the user")
+        .setValue("kick")
+    )
+);
+```
 
 # CommandArgumentChoice
 When setting the argument type to a string, you can add possible options via the CommandArgumentChoice. This class is chainable.
